@@ -1,4 +1,5 @@
-Welcome to the VirtualFurnace API
+Welcome to the **VirtualFurnace API**    
+Here is a simple guide on setting up the API for usage in your own plugin.
 
 ## Setting up the API
 Follow a couple simple steps to setup the API:
