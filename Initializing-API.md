@@ -22,3 +22,5 @@ public class TesterPlugin extends JavaPlugin {
     
 }
 ```
+
+Don't get much easier than that!
