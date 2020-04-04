@@ -56,7 +56,7 @@ Here is an example how to add the shade plugin to your POM
             <configuration>
                 <relocations>
                     <relocation>
-                        <pattern>com.shanebeestudios.vf.api</pattern>
+                        <pattern>com.shanebeestudios.vf</pattern>
                         <shadedPattern>com.myplugin.VirtualFurnaceAPI</shadedPattern>
                     </relocation>
                 </relocations>
