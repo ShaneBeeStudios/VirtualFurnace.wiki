@@ -13,7 +13,7 @@ Example of adding jitpack to your repositories
 ```
 
 Example adding the api to your plugin's dependencies.
-For the score, make sure to use `compile` to shade in the resource.
+For the scope, make sure to use `compile` to shade in the resource.
 ```xml
 <dependencies>
     <dependency>
