@@ -14,7 +14,7 @@ Let's cook some chicken :)
 FurnaceRecipe cooked_chicken = new FurnaceRecipe(Util.getKey("cooked_chicken"), Material.CHICKEN, Material.COOKED_CHICKEN, 200);
 ```
 
-### Special Note:
+#### Special Note:
 At this time, recipe ingredients may only include items that can actually be cooked. IE: Items you can actually put in a furnace. I hope to fix this in the future to allow any material, regardless if Minecraft allows it or not.
 
 ### Registering a recipe
