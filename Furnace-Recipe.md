@@ -1,6 +1,6 @@
 By default the furnaces will not have any recipes, so let's quickly learn how to make some!
 
-## Creating and registering a Furnace Recipe
+## Creating and Registering a Furnace Recipe
 Let's cook some chicken :)
 ### Creating a recipe
 ```java
