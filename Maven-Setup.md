@@ -1,1 +1,52 @@
 ## Coming soon!!!
+
+## Setting up maven repo
+Currently VirtualFurnace is available via JitPack.io   
+Example of adding jitpack to your repositories
+```xml
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+```
+
+Example adding the api to your plugin's dependencies.
+For the score, make sure to use `compile` to shade in the resource.
+```xml
+<dependencies>
+    <dependency>
+        <groupId>com.github.ShaneBeeStudios</groupId>
+        <artifactId>VirtualFurnace</artifactId>
+        <version>1.0.0-Beta1</version>
+        <scope>compile</scope>
+    </dependency>
+</dependencies>
+```
+
+You will also want to redirect the shade using Maven's shade plugin, ex:
+```xml
+<plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-shade-plugin</artifactId>
+    <version>3.2.1</version>
+    <executions>
+        <execution>
+            <id>shade</id>
+            <phase>package</phase>
+            <goals>
+                <goal>shade</goal>
+            </goals>
+        </execution>
+    </executions>
+    <configuration>
+        <relocations>
+            <relocation>
+                <pattern>com.shanebeestudios.vf.api</pattern>
+                <shadedPattern>com.myplugin.VirtualFurnaceAPI</shadedPattern>
+            </relocation>
+        </relocations>
+    </configuration>
+</plugin>
+```
