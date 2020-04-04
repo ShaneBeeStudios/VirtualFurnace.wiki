@@ -14,3 +14,6 @@ Check out the [**FURNACE RECIPE**](https://github.com/ShaneBeeStudios/VirtualFur
 ## Creating Furnaces
 Check out the [**CREATING FURNACES**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Creating-Furnaces) wiki to learn all about creating some fully functioning virtual furnaces.
 
+## Furnace Object
+Want to learn more about what you can do with a virtual furnace object? Well check out the [**FURNACE**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Furnace) wiki.
+
