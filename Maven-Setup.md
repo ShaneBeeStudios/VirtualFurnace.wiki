@@ -25,28 +25,43 @@ For the score, make sure to use `compile` to shade in the resource.
 </dependencies>
 ```
 
-You will also want to redirect the shade using Maven's shade plugin, ex:
+You will also want to redirect the shade using Maven's shade plugin.   
+Here is an example how to add the shade plugin to your POM
 ```xml
-<plugin>
-    <groupId>org.apache.maven.plugins</groupId>
-    <artifactId>maven-shade-plugin</artifactId>
-    <version>3.2.1</version>
-    <executions>
-        <execution>
-            <id>shade</id>
-            <phase>package</phase>
-            <goals>
-                <goal>shade</goal>
-            </goals>
-        </execution>
-    </executions>
-    <configuration>
-        <relocations>
-            <relocation>
-                <pattern>com.shanebeestudios.vf.api</pattern>
-                <shadedPattern>com.myplugin.VirtualFurnaceAPI</shadedPattern>
-            </relocation>
-        </relocations>
-    </configuration>
-</plugin>
+<build>
+    <plugins>
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-javadoc-plugin</artifactId>
+            <version>3.1.1</version>
+            <configuration>
+                <links>
+                    <link>https://hub.spigotmc.org/javadocs/spigot/</link>
+                </links>
+            </configuration>
+        </plugin>
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-shade-plugin</artifactId>
+            <version>3.2.1</version>
+            <executions>
+                <execution>
+                    <id>shade</id>
+                    <phase>package</phase>
+                    <goals>
+                        <goal>shade</goal>
+                    </goals>
+                </execution>
+            </executions>
+            <configuration>
+                <relocations>
+                    <relocation>
+                        <pattern>com.shanebeestudios.vf.api</pattern>
+                        <shadedPattern>com.myplugin.VirtualFurnaceAPI</shadedPattern>
+                    </relocation>
+                </relocations>
+            </configuration>
+        </plugin>
+    </plugins>
+</build>
 ```
