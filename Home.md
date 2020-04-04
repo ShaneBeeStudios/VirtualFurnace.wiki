@@ -11,3 +11,6 @@ Check out the [**FUELS**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki
 ## Furnace Recipe
 Check out the [**FURNACE RECIPE**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Furnace-Recipe) wiki to learn all about creating and registering your own custom furnace recipes.
 
+## Creating Furnaces
+Check out the [**CREATING FURNACES**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Creating-Furnaces) wiki to learn all about creating some fully functioning virtual furnaces.
+
