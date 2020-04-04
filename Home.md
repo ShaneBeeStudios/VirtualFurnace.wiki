@@ -2,7 +2,7 @@ Welcome to the VirtualFurnace wiki!
 
 ## Setting up the API
 Follow a couple simple steps to setup the API:
-1) Add a dependency to your Maven POM and shade in the API -> [**Setup Maven**]()
+1) Add a dependency to your Maven POM and shade in the API -> [**Setup Maven**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Maven-Setup)
 2) Create an instance of the API -> [**Initialize API**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Initializing-API)
 
 ## Fuels
