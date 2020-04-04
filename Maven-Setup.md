@@ -44,8 +44,10 @@ Here is an example how to add the shade plugin to your POM
             <configuration>
                 <relocations>
                     <relocation>
+                        <!-- Make sure to include the main package of VirtualFurnace -->
                         <pattern>com.shanebeestudios.vf</pattern>
-                        <shadedPattern>com.myplugin.VirtualFurnaceAPI</shadedPattern>
+                        <!-- This can be wherever you want it to be -->
+                        <shadedPattern>com.myplugin.somepackage.virtualfurnace</shadedPattern>
                     </relocation>
                 </relocations>
             </configuration>
