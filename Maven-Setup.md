@@ -13,14 +13,12 @@ Example of adding jitpack to your repositories
 ```
 
 Example adding the api to your plugin's dependencies.
-For the scope, make sure to use `compile` to shade in the resource.
 ```xml
 <dependencies>
     <dependency>
         <groupId>com.github.ShaneBeeStudios</groupId>
         <artifactId>VirtualFurnace</artifactId>
         <version>1.0.0-Beta1</version>
-        <scope>compile</scope>
     </dependency>
 </dependencies>
 ```
