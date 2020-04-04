@@ -1,4 +1,4 @@
-## Coming soon!!!
+You can quickly and easily add/shade in the VirtualFurnaceAPI to your plugin using Maven.
 
 ## Setting up maven repo
 Currently VirtualFurnace is available via JitPack.io   
