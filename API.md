@@ -20,3 +20,7 @@ Want to learn more about what you can do with a virtual furnace object? Well che
 
 ## Furnace ItemStack
 The coolest part of all this is you can create ItemStacks linked to virtual furnaces, check out the [**FURNACE ITEMSTACK**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Furnace-Item) wiki.
+
+## Properties
+If creating new furnaces wasn't enough, you can also add some properties to your furnace, to modify its behaviour.
+Check out the [**PROPERTIES**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Properties) wiki.
