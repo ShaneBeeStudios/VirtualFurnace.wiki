@@ -18,7 +18,8 @@ Example adding the api to your plugin's dependencies.
     <dependency>
         <groupId>com.github.ShaneBeeStudios</groupId>
         <artifactId>VirtualFurnace</artifactId>
-        <version>1.0.0-Beta1</version>
+        <!-- Obviously you will want to put the latest version here -->
+        <version>1.0.0-Beta3</version>
     </dependency>
 </dependencies>
 ```
