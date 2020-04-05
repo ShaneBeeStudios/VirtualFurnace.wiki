@@ -1,5 +1,6 @@
 Welcome to the **VirtualFurnace API**    
-Here is a simple guide on setting up and using the API in your own plugin.
+Here is a simple guide on setting up and using the API in your own plugin.   
+Check out the [**JAVA DOCS**](https://shanebeestudios.com/docs/plugins/VirtualFurnace/) for a more comprehensive overview of the API.
 
 ## Setting up the API
 Follow a couple simple steps to setup the API:
