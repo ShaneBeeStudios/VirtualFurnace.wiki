@@ -6,8 +6,8 @@ Example of adding jitpack to your repositories
 ```xml
 <repositories>
     <repository>
-        <id>jitpack.io</id>
-        <url>https://jitpack.io</url>
+        <id>shanebeestudios-repo</id>
+        <url>https://shanebeestudios.com/maven/</url>
     </repository>
 </repositories>
 ```
@@ -16,10 +16,10 @@ Example adding the api to your plugin's dependencies.
 ```xml
 <dependencies>
     <dependency>
-        <groupId>com.github.ShaneBeeStudios</groupId>
+        <groupId>com.shanebeestudios</groupId>
         <artifactId>VirtualFurnace</artifactId>
         <!-- Obviously you will want to put the latest version here -->
-        <version>1.0.0-Beta3</version>
+        <version>1.0.0-Beta3.2</version>
     </dependency>
 </dependencies>
 ```
