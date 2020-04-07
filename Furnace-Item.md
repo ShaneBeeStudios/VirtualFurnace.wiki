@@ -12,14 +12,15 @@ We have a few methods to easily create some ItemStacks with attached furnaces. W
 // Use the create item with furnace method to create a new ItemStack with attached virtual furnace
 // PARAMETERS
 // NAME = This will be the name of the furnace UI itself NOT the name of the itemstack
+// PROPERTIES = Furnace properties, You can use the pre-made ones or make your own
 // MATERIAL = The material which this stack will be
 // GLOWING = whether the item will glow like an enchanted item
-ItemStack furnace_item = furnaceManager.createItemWithFurnace("Virtual Furnace", Material.FURNACE, true);
+ItemStack furnace_item = furnaceManager.createItemWithFurnace("Virtual Furnace", FurnaceProperties.FURNACE, Material.FURNACE, true);
 
 // Same as above plus an optional consumer
 // The consumer allows you to modify the virtual furnace before creation.
 // You can for example add an input or fuel to the virtual furnace
-ItemStack smoker_item = furnaceManager.createItemWithFurnace("Virtual Smoker", Material.SMOKER, false, furnace -> {
+ItemStack smoker_item = furnaceManager.createItemWithFurnace("Virtual Smoker", FurnaceProperties.FURNACE, Material.SMOKER, false, furnace -> {
     furnace.setInput(new ItemStack(Material.CHICKEN, 10));
     furnace.setFuel(new ItemStack(Material.COAL, 2));
 });
@@ -28,14 +29,15 @@ ItemStack smoker_item = furnaceManager.createItemWithFurnace("Virtual Smoker", M
 // Do not, the return will be a CLONE and will not modify the original itemstack
 // PARAMETERS
 // NAME = This will be the name of the furnace UI itself NOT the name of the itemstack
+// PROPERTIES = Furnace properties, You can use the pre-made ones or make your own
 // ITEMSTACK = The itemstack you wish to clone
 // GLOWING = whether the item will glow like an enchanted item
 ItemStack hand = player.getInventory().getItemInMainHand(); // <-- example stack we're gonna use. This will clone the player's held item
-ItemStack furny = furnaceManager.createItemWithFurnace("Furny", hand, true);
+ItemStack furny = furnaceManager.createItemWithFurnace("Furny", FurnaceProperties.FURNACE, hand, true);
 
 // Same as method above, but also including the consumer
 // This again, allows us to modify the furnace before creating an item with it
-ItemStack blast = furnaceManager.createItemWithFurnace("Virtual Blast", hand, false, furnace -> {
+ItemStack blast = furnaceManager.createItemWithFurnace("Virtual Blast", FurnaceProperties.FURNACE, hand, false, furnace -> {
     furnace.setFuel(new ItemStack(Material.COAL, 10));
     furnace.setInput(new ItemStack(Material.IRON_ORE, 20));
 });
