@@ -27,4 +27,4 @@ If creating new furnaces wasn't enough, you can also add some properties to your
 Check out the [**PROPERTIES**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Properties) wiki.
 
 ## Furnace Tiles
-Looking to attach a furnace to some random block? Well look no further, check out the [**FURNACE TILE**]() wiki.
+Looking to attach a furnace to some random block? Well look no further, check out the [**FURNACE TILE**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Furnace-Tile) wiki.
