@@ -25,3 +25,6 @@ The coolest part of all this is you can create ItemStacks linked to virtual furn
 ## Properties
 If creating new furnaces wasn't enough, you can also add some properties to your furnace, to modify its behaviour.
 Check out the [**PROPERTIES**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Properties) wiki.
+
+## Furnace Tiles
+Looking to attach a furnace to some random block? Well look no further, check out the [**FURNACE TILE**]() wiki.
