@@ -64,3 +64,16 @@ In your own plugin, you can use this however you feel fit.
 ```java
 furnaceTile.breakTile();
 ```
+
+## Tile Manager
+The tile manager comes with a whack-a-doodle of methods to create tiles, get tiles, remove tiles, etc.   
+Here is an example of getting a tile based on the block the player is looking at.   
+**NOTE**: You'll probably want to do a null check before attempting to active, but Im not showing that kind of stuff in this example.
+```java
+public void test(Player player) {
+    Block block = player.getTargetBlockExact(10);
+    FurnaceTile tile = ((FurnaceTile) tileManager.getTile(block));
+    tile.activate(player);
+}
+```
+There is plenty more you can do. Check out the [**JAVA DOCS**](https://shanebeestudios.com/docs/plugins/VirtualFurnace/com/shanebeestudios/vf/api/TileManager.html) for more info!
