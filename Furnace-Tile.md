@@ -24,3 +24,43 @@ We can create a furnace tile based on a block itself.
 // block = an instance of a block
 FurnaceTile blockTile = tileManager.createFurnaceTile(block, "MyTile", FurnaceProperties.FURNACE);
 ```
+
+We can do the same thing, but create a furnace first, so we can modify it a bit.   
+**NOTE**: When create a furnace instance **DO NOT** use the FurnaceManager#createFurnace() methods. These methods will create a virtual furnace that starts ticking, when adding it to this tile, it will double tick it. We do not want that, so we will create a new instance of a furnace using the Furnace's constructor.
+```java
+// Create a new furnace
+Furnace furnace = new Furnace("Mr Furnie", FurnaceProperties.FURNACE);
+// Let's modify it a bit
+furnace.setFuel(new ItemStack(Material.COAL, 64));
+// Now we create our new tile
+tileManager.createFurnaceTile(block, furnace);
+```
+
+## Tile Methods
+Currently the tiles do not have much you can do with them, but let's go over what you CAN do.
+
+### Open Inventory
+After creating a tile, we can open the inventory to a player.   
+Here is a little example method of how we do this.
+```java
+public void makeFurnace(Player player) {
+    // Let's get the block the player is looking at
+    Block block = player.getTargetBlockExact(20);
+    // Now we shall create a new furnace object to use in our tile. 
+    // We named it after the player, for fun!
+    Furnace furnace = new Furnace(player.getName() + "'s Furnace");
+    // Create a new furnace tile
+    FurnaceTile furnaceTile = tileManager.createFurnaceTile(block, furnace);
+    // After all this we can 'activate' the tile for the player
+    // This just opens the inventory to the player
+    furnaceTile.activate(player);
+}
+```
+
+### Break Tile
+This method is mainly used internally to drop the inventory when the player breaks the block attacked to this tile.   
+When using this method, the tile will be removed from the virtual furnace ecosystem.   
+In your own plugin, you can use this however you feel fit. 
+```java
+furnaceTile.breakTile();
+```
