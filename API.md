@@ -28,3 +28,6 @@ Check out the [**PROPERTIES**](https://github.com/ShaneBeeStudios/VirtualFurnace
 
 ## Furnace Tiles
 Looking to attach a furnace to some random block? Well look no further, check out the [**FURNACE TILE**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Furnace-Tile) wiki.
+
+## Virtual Chunks
+Virtual chunks are mainly used internally, but you too can also play around with them. Check out the [**VIRTUAL CHUNK**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Virtual-Chunk) wiki.
