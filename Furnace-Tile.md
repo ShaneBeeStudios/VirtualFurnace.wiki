@@ -76,4 +76,7 @@ public void test(Player player) {
     tile.activate(player);
 }
 ```
+
+### Virtual Chunks
+Read more about virtual chunks in the [**VIRTUAL CHUNK**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Virtual-Chunk) wiki.   
 There is plenty more you can do. Check out the [**JAVA DOCS**](https://shanebeestudios.com/docs/plugins/VirtualFurnace/com/shanebeestudios/vf/api/TileManager.html) for more info!
