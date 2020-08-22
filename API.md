@@ -8,7 +8,8 @@ Follow a couple simple steps to setup the API:
 2) Create an instance of the API -> [**Initialize API**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Initializing-API)
 
 ## Fuels
-Check out the [**FUELS**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Fuels) wiki to learn about creating and registering fuels
+Check out the [**FUELS**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Fuels) wiki to learn about creating and registering fuels.   
+**NOTE**: No fuels are registered by default. Please read the fuels wiki for more information.
 
 ## Furnace Recipe
 Check out the [**FURNACE RECIPE**](https://github.com/ShaneBeeStudios/VirtualFurnace/wiki/Furnace-Recipe) wiki to learn all about creating and registering your own custom furnace recipes.
